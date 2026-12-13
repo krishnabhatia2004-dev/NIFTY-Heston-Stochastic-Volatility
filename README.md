@@ -146,7 +146,7 @@ The out-of-sample exercise uses a random expiry-stratified holdout rather than a
 
 ## 10. Research Report
 
-The detailed research report is available in the `report/` directory.
+The detailed research report is available in the report/Heston_NIFTY_REPORT.pdf
 
 The PDF version will be added after final editing.
 
