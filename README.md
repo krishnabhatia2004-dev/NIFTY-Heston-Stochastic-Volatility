@@ -149,7 +149,7 @@ The out-of-sample exercise uses a random expiry-stratified holdout rather than a
 The detailed research report is available in the report/Heston_NIFTY_REPORT.pdf
 
 
-[Read the Full Heston Model Research Report](report/Heston_NIFTY_REPORT.pdf)
+[Read the Full Heston Model Research Report](data/notebooks/results/figures/report/Heston_NIFTY_REPORT.pdf)
 
 ---
 
